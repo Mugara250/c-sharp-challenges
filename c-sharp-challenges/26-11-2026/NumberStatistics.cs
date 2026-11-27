@@ -11,7 +11,7 @@ public static class NumberStatistics
         if (numbers == Array.Empty<int>()) return null;
 
         if (numbers.Distinct().ToList().Count == 1) return null;
-
+        
         int largest = numbers.Max();
 
         int secondLargest = 0;
@@ -20,6 +20,7 @@ public static class NumberStatistics
         {
             if (j == largest) continue;
             secondLargest = j;
+            break;
         }
 
         foreach (var t in numbers)
